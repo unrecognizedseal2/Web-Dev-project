@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fighter Jet Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background GIF -->
+  <img src="VnzsLOe.gif" class="bg-gif" alt="Background" />
+  <div class="overlay"></div>
+  <div class="content">
+
+    <!-- Navigation -->
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showTab('home')">Home</a></li>
+        <li><a href="#" onclick="showTab('explore')">Explore Jets</a></li>
+        <li><a href="#" onclick="showTab('add')">Add Jet</a></li>
+        <li><a href="#" onclick="showTab('about')">About</a></li>
+      </ul>
+    </nav>
+
+    <section id="home" class="tab active">
+  <h1>Fighter Jet Explorer</h1>
+  <p>Discover the most advanced aircraft in the skies.</p>
+  <br />
+  <h3>Why Fighter Jets?</h3>
+  <p>
+    Fighter jets represent the cutting edge of aerospace engineering. Designed for speed, stealth, and precision, these aircraft dominate the skies in both defense and deterrence. From supersonic interceptors to stealth bombers, each jet tells a story of innovation and power.
+  </p>
+  <br />
+  <h3>What This Site Offers</h3>
+  <ul style="list-style: none; padding: 0;">
+    <li>🛩️ Explore legendary jets from around the world</li>
+    <li>📊 View key specs and mission roles</li>
+    <li>📝 Add your own jet entries with a simple form</li>
+    <li>🎯 Learn about the evolution of air combat technology</li>
+  </ul>
+</section>
+
+    <section id="explore" class="tab">
+      <h2>Jet Showcase</h2>
+      <div class="jet-grid">
+        <div class="jet-card">
+          <img src="https://npr.brightspotcdn.com/dims4/default/7aa548b/2147483647/strip/true/crop/6957x4640+0+0/resize/880x587!/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Ffb%2F52%2F59d6e1c6428498eb2fc57a88e089%2F9095266.jpg" alt="F-22 Raptor" />
+          <h3>F-22 Raptor</h3>
+          <p>Stealth air superiority fighter by Lockheed Martin.</p>
+        </div>
+        <div class="jet-card">
+          <img src="https://warfarehistorynetwork.com/wp-content/uploads/2024/09/M-Fal25-Weapons-Flying-Wing-1-2000x1229.jpg" alt="B-2 Spirit" />
+          <h3>B-2 Spirit</h3>
+          <p>Stealth bomber with flying wing design.</p>
+        </div>
+        <div class="jet-card">
+          <img src="https://i2.wp.com/asiatimes.com/wp-content/uploads/2020/12/Handout-2-1.png?fit=1020%2C627&ssl=1" alt="Su-57 Felon" />
+          <h3>Su-57 Felon</h3>
+          <p>Russia’s fifth-gen stealth fighter.</p>
+        </div>
+        <div class="jet-card">
+  <img src="https://images.dassault-aviation.com/w_980,f_auto,q_auto,g_center,dpr_auto,c_fill/wp-auto-upload/2/files/2015/02/W1I0345-1.jpg" alt="Dassault Rafale" />
+  <h3>Dassault Rafale</h3>
+  <p>French multirole fighter with delta wing design and carrier capability.</p>
+</div>
+
+<div class="jet-card">
+  <img src="https://www.19fortyfive.com/wp-content/uploads/2022/03/F-35.jpg" alt="F-35 Lightning II" />
+  <h3>F-35 Lightning II</h3>
+  <p>Fifth-gen stealth fighter with advanced sensors and vertical lift variants.</p>
+</div>
+
+<div class="jet-card">
+  <img src="https://nationalinterest.org/wp-content/uploads/2020/07/mig29.jpg" alt="MiG-19 Farmer" />
+  <h3>MiG-29</h3>
+  <p>Cold War-era Soviet jet, first supersonic fighter with twin engines.</p>
+</div>
+
+<div class="jet-card">
+  <img src="https://eurasiantimes.com/wp-content/uploads/2022/08/Sukhoi-Su-35-Fighter-jet-Russia-Ukraine.jpg" alt="Su-35 Flanker" />
+  <h3>Su-35 Flanker</h3>
+  <p>Russian supermaneuverable multirole fighter with thrust-vectoring engines.</p>
+</div>
+<div class="jet-card">
+  <img src="https://www.twz.com/wp-content/uploads/2025/01/muder-hornet-air-to-air-loadout-nickname.jpg" alt="F/A-18 Super Hornet" />
+  <h3>F/A-18 Super Hornet</h3>
+  <p>Carrier-capable multirole fighter used by the U.S. Navy. Known for reliability and versatility.</p>
+</div>
+
+<div class="jet-card">
+  <img src="https://i0.wp.com/www.flyajetfighter.com/wp-content/uploads/2023/09/Eurofighter-Typhoon.jpg?ssl=1" alt="Eurofighter Typhoon" />
+  <h3>Eurofighter Typhoon</h3>
+  <p>European-built multirole jet with high agility and advanced avionics. Operated by several NATO countries.</p>
+</div>
+
+<div class="jet-card">
+  <img src="https://euro-sd.com/wp-content/uploads/2025/01/Saab-Gripen-C_D-Saab-1024x661.jpg" alt="JAS 39 Gripen" />
+  <h3>JAS 39 Gripen</h3>
+  <p>Swedish lightweight fighter with advanced sensors and low operating cost. A true 4.5-gen workhorse.</p>
+</div>
+  </div>
+    </section>
+
+    <!-- Add Jet Tab -->
+    <section id="add" class="tab">
+      <h2>Add New Jet</h2>
+      <form id="jetForm">
+        <input type="text" name="jetName" placeholder="Jet Name" required />
+        <input type="text" name="model" placeholder="Model" required />
+        <input type="text" name="country" placeholder="Country" required />
+        <input type="number" name="speed" placeholder="Speed (km/h)" min="500" max="2500" required />
+        <select name="status" required>
+          <option value="">Status</option>
+          <option value="Active">Active</option>
+          <option value="Retired">Retired</option>
+        </select>
+        <input type="date" name="lastMaintenance" required />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+
+   <section id="about" class="tab">
+  <h2>About Fighter Jets</h2>
+  <p>
+    Fighter jets are high-speed, tactical aircraft designed for air superiority, interception, and precision strikes. They combine advanced avionics, stealth technology, and powerful engines to dominate aerial combat.
+  </p>
+  <br />
+  <h3>Evolution of Air Power</h3>
+  <p>
+    From the early MiG-19 to modern stealth platforms like the F-35 and Su-57, fighter jets have evolved dramatically. Each generation brings new capabilities—better radar, faster speeds, and smarter weapons systems.
+  </p>
+  <br />
+  <h3>Global Impact</h3>
+  <p>
+    Fighter jets play a critical role in national defense, peacekeeping, and deterrence. They symbolize technological leadership and strategic readiness across the globe.
+  </p>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 Fighter Jet Explorer | Designed by Vatsal</p>
+</footer>
+
+  </div>
+  <script>
+    function showTab(tabId) {
+      document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
